@@ -1,0 +1,39 @@
+{
+  "terbaik": "Logistic Regression",
+  "metrik": {
+    "Logistic Regression": {
+      "akurasi": 0.7126679462571976,
+      "precision": 0.6897075579187238,
+      "recall": 0.7275641025641025,
+      "f1": 0.708130239812829,
+      "roc_auc": 0.7935237278687906,
+      "log_loss": 0.5486198527213503,
+      "param": "{'clf__C': 0.01}"
+    },
+    "Random Forest": {
+      "akurasi": 0.7145873320537428,
+      "precision": 0.6871985157699444,
+      "recall": 0.7419871794871795,
+      "f1": 0.7135426700057792,
+      "roc_auc": 0.7882399606503788,
+      "log_loss": 0.5605827959676463,
+      "param": "{'clf__max_depth': 6, 'clf__min_samples_leaf': 5, 'clf__n_estimators': 200}"
+    },
+    "Gradient Boosting": {
+      "akurasi": 0.7145873320537428,
+      "precision": 0.6976106541323933,
+      "recall": 0.7135416666666666,
+      "f1": 0.7054862348979996,
+      "roc_auc": 0.7919804332473593,
+      "log_loss": 0.5529332464337844,
+      "param": "{'clf__learning_rate': 0.03, 'clf__max_depth': 3, 'clf__max_iter': 100}"
+    }
+  },
+  "n_data": 26049,
+  "n_train": 20839,
+  "n_test": 5210,
+  "periode_test": [
+    "2022-01-17",
+    "2026-11-17"
+  ]
+}
